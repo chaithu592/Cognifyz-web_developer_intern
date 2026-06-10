@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Color Change Button</title>
+    <style>
+        button {
+            padding: 15px 30px;
+            font-size: 16px;
+            background-color: teal;
+            color: white;
+            border: none;
+            border-radius: 5px;
+            cursor: pointer;
+        }
+    </style>
+</head>
+<body>
+
+    <button onclick="changeColor()" id="colorBtn">
+        Click Me
+    </button>
+
+    <script>
+        function changeColor() {
+            document.getElementById("colorBtn").style.backgroundColor = "orange";
+        }
+    </script>
+
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Greeting Alert</title>
+</head>
+<body>
+
+    <script>
+        var currentHour = new Date().getHours();
+        var greeting;
+
+        if (currentHour < 12) {
+            greeting = "Good Morning!";
+        } else if (currentHour < 18) {
+            greeting = "Good Afternoon!";
+        } else {
+            greeting = "Good Evening!";
+        }
+
+        alert(greeting + " Welcome to Cognifyz!");
+    </script>
+
+</body>
+</html>

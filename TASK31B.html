@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Automatic Slideshow</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background-color: #222;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+        }
+
+        .slideshow {
+            width: 600px;
+            height: 350px;
+            overflow: hidden;
+            border-radius: 10px;
+            position: relative;
+        }
+
+        .slides {
+            display: flex;
+            width: 300%;
+            animation: slide 9s infinite;
+        }
+
+        .slides img {
+            width: 600px;
+            height: 350px;
+            object-fit: cover;
+        }
+
+        @keyframes slide {
+            0%   { transform: translateX(0); }
+            33%  { transform: translateX(-600px); }
+            66%  { transform: translateX(-1200px); }
+            100% { transform: translateX(0); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="slideshow">
+        <div class="slides">
+            <img src="software.png">
+            <img src="codes.avif">
+            <img src="person.avif">
+        </div>
+    </div>
+
+</body>
+</html>

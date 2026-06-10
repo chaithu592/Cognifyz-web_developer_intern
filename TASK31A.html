@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f4f4f4;
+            text-align: center;
+        }
+
+        h1 {
+            margin: 30px 0;
+        }
+
+        .gallery {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .gallery a img {
+            width: 150px;
+            height: 100px;
+            object-fit: cover;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+
+        .gallery a img:hover {
+            transform: scale(1.1);
+        }
+
+        /* Enlarged Image */
+        .lightbox {
+            display: none;
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            background: rgba(0,0,0,0.8);
+            justify-content: center;
+            align-items: center;
+        }
+
+        .lightbox img {
+            width: 60%;
+            border-radius: 10px;
+        }
+
+        .lightbox:target {
+            display: flex;
+        }
+
+        .close {
+            position: absolute;
+            top: 20px;
+            right: 40px;
+            color: white;
+            font-size: 30px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>Basic Image Gallery</h1>
+
+    <div class="gallery">
+        <a href="#img1"><img src="software.png" alt=""></a>
+        <a href="#img2"><img src="codes.avif" alt=""></a>
+        <a href="#img3"><img src="person.avif" alt=""></a>
+    </div>
+
+    <!-- Enlarged Images -->
+    <div id="img1" class="lightbox">
+        <a href="#" class="close">&times;</a>
+        <img src="software.png">
+    </div>
+
+    <div id="img2" class="lightbox">
+        <a href="#" class="close">&times;</a>
+        <img src="codes.avif">
+    </div>
+
+    <div id="img3" class="lightbox">
+        <a href="#" class="close">&times;</a>
+        <img src="person.avif">
+    </div>
+
+</body>
+</html>
